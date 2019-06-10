@@ -6,10 +6,10 @@
 
 * Languages
 
-   * Swift
+   * [Swift](https://github.com/fahadL7/Mobile-Platform-Interview-Standardisation/wiki/Swift-Interview-Questions)
    * Kotlin
    * Java
 
 * OS
-   * IOS
+   * [iOS](https://github.com/fahadL7/Mobile-Platform-Interview-Standardisation/wiki/iOS---OS-specific-Questions)
    * Android
