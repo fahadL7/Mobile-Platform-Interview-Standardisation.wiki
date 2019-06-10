@@ -1,5 +1,6 @@
-1. Home
+1.[Home](https://github.com/fahadL7/Mobile-Platform-Interview-Standardisation/wiki).
+
 2. Languages
-   * Swift
+   * [Swift](https://github.com/fahadL7/Mobile-Platform-Interview-Standardisation/wiki/Swift-Interview-Questions)
    * Kotln
    * Java
