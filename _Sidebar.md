@@ -6,4 +6,4 @@
    * Java
 3. OS
    * [iOS](https://github.com/fahadL7/Mobile-Platform-Interview-Standardisation/wiki/iOS---OS-specific-Questions)
-   * Android
+   * Android(https://github.com/fahadL7/Mobile-Platform-Interview-Standardisation/wiki/Cotlin-Padikkaan-pettuo)
