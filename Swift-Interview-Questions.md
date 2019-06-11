@@ -31,6 +31,3 @@ Use a value type when:
 
 output: ["User1", "User2", "User3"]
 
-**Test
-
-
