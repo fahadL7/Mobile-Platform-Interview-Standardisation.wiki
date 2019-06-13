@@ -1,1 +1,0 @@
-Resmi Superaaa
