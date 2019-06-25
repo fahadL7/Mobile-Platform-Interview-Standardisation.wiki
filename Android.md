@@ -21,3 +21,14 @@ After extending View class, you need to complete the following steps:
 **5. What is the difference between Serializable and Parcelable?**
 Serializable is a standard Java interface that’s easy to integrate into your app, as it doesn’t require any methods. Despite being easy to implement, Serializable uses the Java reflection API, which makes it a slow process that creates lots of temporary objects.
 Parcelable is optimized for Android, so it’s faster than Serializable. It’s also fully customizable, so you can be explicit about the serialization process, which results in less garbage objects.
+
+
+**6. Explain working of Retrofit? What are the advanttages of using Retrofit?
+Retrofit is the class through which your API interfaces are turned into callable objects. By default, Retrofit will give you sane defaults for your platform but it allows for customization.
+Developing an own type-safe HTTP library to interface with a REST API can be a real pain: you have to handle many aspects, such as making connections, caching, retrying failed requests, threading, response parsing, error handling, and more. 
+Retrofit, on the other hand, is a well-planned, documented and tested library that will save you a lot of precious time and headaches.
+
+Advantages
+Retrofit will save your development time
+Allows for customisation.
+
