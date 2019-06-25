@@ -25,8 +25,9 @@ Parcelable is optimized for Android, so it’s faster than Serializable. It’s 
 
 **6. Explain working of Retrofit? What are the advanttages of using Retrofit?**
 Retrofit is the class through which your API interfaces are turned into callable objects. By default, Retrofit will give you sane defaults for your platform but it allows for customization.
-Developing an own type-safe HTTP library to interface with a REST API can be a real pain: you have to handle many aspects, such as making connections, caching, retrying failed requests, threading, response parsing, error handling, and more. 
-Retrofit, on the other hand, is a well-planned, documented and tested library that will save you a lot of precious time and headaches.Using Retrofit,An HTTP request is created the same way no matter what the endpoint is, or what the parameters are.
+When we use traditional way you have to handle many aspects, such as making connections, caching, retrying failed requests, threading, response parsing, error handling, and more. 
+Retrofit, on the other hand, is a well-planned, documented and tested library that will save you a lot of precious time and headaches.
+When you have a set of classes that do the same thing, and the only thing that is different can be expressed as a method call, using a proxy of an interface can be an option. Retrofit library does this. An HTTP request is created the same way no matter what the endpoint is, or what the parameters are.
 
 **Advantages**
 Retrofit will save your development time
