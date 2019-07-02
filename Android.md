@@ -33,8 +33,8 @@ When you have a set of classes that do the same thing, and the only thing that i
 **Retrofit will save your development time**
 **Allows for customisation.**
 
-**7. How to securely store data in SharedPreferences**
-**8. How garbage collection works in android?How can we avoid frequent Garbage Collection?**
-**9. Briefly explain Memory Management in Android?**
-** 10. How to avoid Memory Leaks in android? **
+**7. How to securely store data in SharedPreferences **
+**8. How garbage collection works in android?How can we avoid frequent Garbage Collection? **
+**9. Briefly explain Memory Management in Android? **
+**10. How to avoid Memory Leaks in android? **
 
