@@ -30,8 +30,8 @@ Retrofit, on the other hand, is a well-planned, documented and tested library th
 When you have a set of classes that do the same thing, and the only thing that is different can be expressed as a method call, using a proxy of an interface can be an option. Retrofit library does this. An HTTP request is created the same way no matter what the endpoint is, or what the parameters are.
 
 **Advantages**
-**Retrofit will save your development time**
-**Allows for customisation.**
+Retrofit will save your development time
+Allows for customisation.
 
 **7. How to securely store data in SharedPreferences **
 **8. How garbage collection works in android?How can we avoid frequent Garbage Collection? **
