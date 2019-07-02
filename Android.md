@@ -43,12 +43,12 @@ Allows for customisation.
 
 
 
-**9. Briefly explain Memory Management in Android? **
+** 9. Briefly explain Memory Management in Android? **
 
 
 
 
-**10. How to avoid Memory Leaks in android? **
+ **10. How to avoid Memory Leaks in android? **
 
 
 
