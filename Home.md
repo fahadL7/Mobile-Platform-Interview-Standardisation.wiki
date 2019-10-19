@@ -13,3 +13,5 @@
 * OS
    * [iOS](https://github.com/fahadL7/Mobile-Platform-Interview-Standardisation/wiki/iOS---OS-specific-Questions)
    * [Android](https://github.com/fahadL7/Mobile-Platform-Interview-Standardisation/wiki/Android)
+* Algorithm & Data Structures
+   * [Algorithm & Data Structures](https://github.com/fahadL7/Mobile-Platform-Interview-Standardisation/wiki/Algorithm-&-Data-Structures)
